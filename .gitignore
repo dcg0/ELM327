@@ -1,0 +1,20 @@
+# Local environment files; commit safe examples only
+.env
+.env.*
+!.env.example
+
+# Private certificate/key containers (never commit private credentials)
+*.pem
+*.p12
+*.pfx
+
+# Operating system and editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.swp
