@@ -24,3 +24,4 @@ Antes de describir funciones como disponibles, documenta aquí:
 ## Seguridad
 
 No publiques credenciales, números de identificación del vehículo ni registros con datos personales. Si más adelante se añade software para vehículos, explica qué datos utiliza y valida su funcionamiento antes de presentarlo como herramienta de diagnóstico o reparación.
+> **Nota:** el `.gitignore` de este repositorio sigue el estándar universal de DC-LAB, adaptado a este proyecto conservando sus reglas específicas.
